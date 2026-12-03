@@ -64,6 +64,8 @@ Victoria 的个人仓库：存放为她专门建的 Muse skill，以及她的素
 
 `material-library/全量清单.csv` 是全部 90 个媒体的实测清单（规格以 ffprobe / 图片实测为准），据此可以定位每一个媒体文件。
 
+**提示词索引（2026-12-03 按 apimodels/muse-video-prompts 的整理方法重编）**：04 的 13 个模块已编 VP001–VP013，每份加了统一头信息（分类 / 状态 / 来源 / 搭配 / 已知坑），正文未改；索引页在 `material-library/04_提示词库/README.md`（分类表 + 「这些提示词是怎么写的」），机器可读全集在 `material-library/data/prompts.json`。
+
 ### 媒体原件在哪里：Release `material-library-v4`
 
 - 媒体共 100 个文件、约 259 MB（视频 62 个约 237 MB、图片 28 个约 15 MB、音频 10 个约 6 MB）。仓库正文只放文字（连接器只能推 UTF-8 文字，二进制会被拒绝），媒体原件打包放在本仓库的 Release 里，仓库保持轻量
@@ -80,4 +82,5 @@ Victoria 的个人仓库：存放为她专门建的 Muse skill，以及她的素
 | 2026-12-03 | 首次导入：2 个 skill（6 个文件）+ README | f9d7616 |
 | 2026-12-03 | README 扩写 + 素材库 29 个文字文件 | 96f3408 |
 | 2026-12-03 | 媒体原件 100 个 + 页面导出版打包发布到 Release `material-library-v4`（25 个附件） | Release |
-| 2026-12-03 | README 同步 Release 说明 | 本次提交 |
+| 2026-12-03 | README 同步 Release 说明 | a65257f |
+| 2026-12-03 | 提示词重编：VP001–VP013 编号 + 统一头信息 + 04 索引页 + data/prompts.json | 本次提交 |

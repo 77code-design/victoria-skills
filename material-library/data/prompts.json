@@ -1,0 +1,279 @@
+{
+  "name": "Victoria prompt modules",
+  "version": "v4-prompts-index-2026-12-03",
+  "description": "Victoria 定版提示词模块的机器可读索引。整理方法借鉴 apimodels/muse-video-prompts（编号+统一头信息+分类索引+json），内容为 Victoria 自己的定版资产。正文以各模块文件为准，本文件只作索引。",
+  "index_page": "material-library/04_提示词库/README.md",
+  "count": 13,
+  "categories": {
+    "人物锁定": 2,
+    "发型": 1,
+    "妆容": 3,
+    "穿搭": 4,
+    "场景": 1,
+    "融合": 1,
+    "编导手法": 1
+  },
+  "prompts": [
+    {
+      "id": "VP001",
+      "title": "人物锁定 · 角色A（中分超长黑发）",
+      "category": "人物锁定",
+      "status": "定版",
+      "path": "material-library/04_提示词库/人物锁定-角色A.md",
+      "source": "2026-12-02 编导版提示词（角色A定版段落）",
+      "date": "2026-12-02",
+      "usage": "人物锁定段，拼在整条提示词最前面；时长/画幅由所拼的场景段决定",
+      "reference_images": "需要（角色A参考图锁脸）",
+      "structure": "单段锁定（脸 / 发 / 妆容基调 / 指甲）",
+      "pairs_with": [
+        "VP004",
+        "VP005",
+        "VP006"
+      ],
+      "pairs_note": "妆容 VP004 / VP005 / VP006 + 任一穿搭 + 场景或手法段",
+      "known_pitfalls": "原文未单列；锁定口径见正文（脸部完全按参考图、不网红化、不过度磨皮）",
+      "char_count": 203,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP002",
+      "title": "人物锁定 · 角色B（栗棕卷 · 珍珠耳钉）",
+      "category": "人物锁定",
+      "status": "定版",
+      "path": "material-library/04_提示词库/人物锁定-角色B.md",
+      "source": "2026-12-02 Victoria 提供的角色B定版提示词，原文入库",
+      "date": "2026-12-02",
+      "usage": "人物锁定段，拼在整条提示词最前面",
+      "reference_images": "需要（角色B定妆参照图）",
+      "structure": "三段（脸 / 头发 / 妆容）+ 禁止清单",
+      "pairs_with": [],
+      "pairs_note": "妆容以本段自带为准；服装、场景另拼",
+      "known_pitfalls": "禁止清单见正文，重点一条：勿把闭唇浅笑锁成全程闭眼",
+      "char_count": 449,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP003",
+      "title": "发型 · 双丸子头（角色A变体）",
+      "category": "发型",
+      "status": "已锁定（Victoria 2026-12-03 确认）",
+      "path": "material-library/04_提示词库/发型-双丸子头.md",
+      "source": "2026-12-03 抖音重制2「悲伤嘎」原片逐帧提取；定妆图 bd683957（正面）、d736e46e（微侧脸）",
+      "date": "2026-12-03",
+      "usage": "发型段，替换人物锁定段里的发型描述时使用",
+      "reference_images": "需要（双丸子头定妆图，正面 + 微侧脸）",
+      "structure": "单段发型描述 + 来源与状态",
+      "pairs_with": [
+        "VP006",
+        "VP008"
+      ],
+      "pairs_note": "妆容 VP006（唇改水光粉唇）+ 穿搭 VP008",
+      "known_pitfalls": "原片是全盘版，已按 Victoria 的决定锁定「双丸子+长披发」版，勿再纠正回全盘；丸子晃头时有崩坏风险",
+      "char_count": 455,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP004",
+      "title": "妆容 · 正常淡妆",
+      "category": "妆容",
+      "status": "定版（2026-12-02）",
+      "path": "material-library/04_提示词库/妆容-正常淡妆.md",
+      "source": "2026-12-02 定版（上一版翻车三因修正后定版）",
+      "date": "2026-12-02",
+      "usage": "妆容段，拼在人物锁定段之后",
+      "reference_images": "不需要（妆容段本身）",
+      "structure": "单段全脸妆容 + 禁止清单 + 定版背景",
+      "pairs_with": [
+        "VP001",
+        "VP002"
+      ],
+      "pairs_note": "人物锁定 VP001 / VP002 之后拼",
+      "known_pitfalls": "上一版翻车三因——粉色眼影、腮红横过鼻梁、眼下青影——本版全禁，勿带回",
+      "char_count": 366,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP005",
+      "title": "妆容 · 加妆精致版（要点存档）",
+      "category": "妆容",
+      "status": "要点存档（原则 + 实测代价）",
+      "path": "material-library/04_提示词库/妆容-加妆精致版要点.md",
+      "source": "卧室 POV 加妆版实测（10s / 720×1280 / 24fps）后总结",
+      "date": null,
+      "usage": "加妆时的方法段，不是整段复制的妆容稿；按要点改已有妆容段",
+      "reference_images": "不需要",
+      "structure": "原则 + 实测效果 + 实测代价 + 修正口径",
+      "pairs_with": [
+        "VP004",
+        "VP006"
+      ],
+      "pairs_note": "与 VP004 / VP006 配合：加妆只动唇 + 皮肤段",
+      "known_pitfalls": "唇色易偏艳偏亮，要压低半号；妆加厚后磨皮变多、毛孔变弱；调时只动唇 + 皮肤段，不动眼妆",
+      "char_count": 275,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP006",
+      "title": "妆容 · 甜妹纯欲氛围妆",
+      "category": "妆容",
+      "status": "定版（2026-12-03）",
+      "path": "material-library/04_提示词库/妆容-甜妹纯欲氛围妆.md",
+      "source": "2026-12-03 定版；腮红淡度以定版基准图为准（角色A甜妹妆定版图 fbc27a5a）",
+      "date": "2026-12-03",
+      "usage": "妆容段，拼在人物锁定段之后",
+      "reference_images": "定版基准图 fbc27a5a（校腮红淡度用）",
+      "structure": "分部位段（底妆 / 腮红 / 眉 / 眼 / 鼻 / 唇）",
+      "pairs_with": [
+        "VP001",
+        "VP003",
+        "VP010"
+      ],
+      "pairs_note": "人物锁定 VP001；常配发型 VP003、穿搭 VP010",
+      "known_pitfalls": "腮红必须按定版口径：低饱和蜜桃粉、透出来的粉晕；禁止写成重度、浓艳或高饱和（此前已两次修正）",
+      "char_count": 916,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP007",
+      "title": "穿搭 · 奶油米白色吊带背心",
+      "category": "穿搭",
+      "status": "定版",
+      "path": "material-library/04_提示词库/穿搭-奶油吊带.md",
+      "source": "定版穿搭段，原文入库（文件未注日期）",
+      "date": null,
+      "usage": "穿搭段，整段复用",
+      "reference_images": "不需要（服装段本身）",
+      "structure": "单段服装描述 + 不要清单",
+      "pairs_with": [],
+      "pairs_note": "人物锁定 + 妆容之后拼；下摆塞进裙子腰头，下装另定",
+      "known_pitfalls": "生成器两次把门襟做成整排 6 颗扣到下摆——整图重生治不好，下次走「只对胸下段局部修图」；包的黑色链条带勿生成成衣服吊带",
+      "char_count": 347,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP008",
+      "title": "穿搭 · 米色露肩两件套针织",
+      "category": "穿搭",
+      "status": "已锁定（随双丸子头定妆图一起确认）",
+      "path": "material-library/04_提示词库/穿搭-米色露肩两件套针织.md",
+      "source": "2026-12-03 抖音重制2 原片服装逐帧提取；定妆图 bd683957",
+      "date": "2026-12-03",
+      "usage": "穿搭段，整段复用",
+      "reference_images": "需要（定妆图 bd683957）",
+      "structure": "单段服装描述 + 来源与状态",
+      "pairs_with": [
+        "VP003",
+        "VP006"
+      ],
+      "pairs_note": "发型 VP003 + 妆容 VP006（水光粉唇）",
+      "known_pitfalls": "内外同色，生成器易把两件套并成一件或把内层画没——必须写死两层，验收第一眼看肩颈层次；外层滑移方向不稳定属正常动态",
+      "char_count": 397,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP009",
+      "title": "穿搭 · 纯白高领舞蹈套装",
+      "category": "穿搭",
+      "status": "定版（2026-12-02，整段原样复用、逐字不改）",
+      "path": "material-library/04_提示词库/穿搭-纯白高领舞蹈套装.md",
+      "source": "白衣手势舞视频 v2 定版服装（720×1280 版）",
+      "date": "2026-12-02",
+      "usage": "穿搭段（舞蹈类），整段原样复用",
+      "reference_images": "参考图只锁脸 / 发型 / 美甲，服装与参考图脱钩",
+      "structure": "固定段（可直接复制）+ 负面清单",
+      "pairs_with": [
+        "VP001"
+      ],
+      "pairs_note": "人物锁定 VP001 + 舞蹈类场景 / 手法段",
+      "known_pitfalls": "v1 被参考图污染（生成了圆领 + 蝴蝶结印花白 T）：参考图里的黑白插肩 T 与本套装无关，用词必须带固定段的无印花口径和负面清单",
+      "char_count": 809,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP010",
+      "title": "穿搭 · 黑色束腰连衣裙",
+      "category": "穿搭",
+      "status": "定版（抖音重制与角色A甜妹妆图均用此版）",
+      "path": "material-library/04_提示词库/穿搭-黑色束腰连衣裙.md",
+      "source": "2026-12-03 抖音原片逐帧提取，原文入库",
+      "date": "2026-12-03",
+      "usage": "穿搭段，整段复用",
+      "reference_images": "不需要（服装段本身）",
+      "structure": "单段服装描述 + 来源 / 状态 / 已知坑",
+      "pairs_with": [
+        "VP001",
+        "VP006"
+      ],
+      "pairs_note": "人物锁定 VP001 + 妆容 VP006",
+      "known_pitfalls": "领口易滑成一字露肩——盯住「领口搭在肩上、只露锁骨」；绑带易做成正面整片交叉束身衣，原片是腰前两侧收带",
+      "char_count": 383,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP011",
+      "title": "场景 · 卧室宠物互动 — 布偶猫 30 秒",
+      "category": "场景",
+      "status": "定版（无待填项）",
+      "path": "material-library/04_提示词库/场景-卧室宠物互动-布偶猫30秒.md",
+      "source": "2026-12-02 截图提示词，Hana 读后补全；Victoria 发来人物图和猫图后按参考图定版",
+      "date": "2026-12-02",
+      "usage": "整条场景稿：30 秒一镜到底设计，实际生成分 3 段、上一段尾帧续接下一段首帧",
+      "reference_images": "需要（人物参考图 + 猫参考图，共两张）",
+      "structure": "定版锁定（人物 / 猫 / 被子）+ 已知风险 + 分段脚本",
+      "pairs_with": [],
+      "pairs_note": "本条专用新人物，不默认拼 VP001 / VP002",
+      "known_pitfalls": "原稿的「小虎斑猫」描述全部作废——参考图是成年蓝双色布偶（蓝眼长毛）；30 秒超生成器单次上限，须分段；长毛猫跨段最容易变花色和毛量",
+      "char_count": 3512,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP012",
+      "title": "融合提示词｜角色B × 卧室拆解版（人物+环境+动作）",
+      "category": "融合",
+      "status": "存档备查，未生成（勿直接拿去生成卧室版）",
+      "path": "material-library/04_提示词库/融合-角色B卧室拆解版.md",
+      "source": "2026-12-02 侧边对话：角色B定妆参照图 + 正常淡妆卧室版逐秒拆解融合",
+      "date": "2026-12-02",
+      "usage": "整条融合稿（人物+环境+动作），只作存档参考",
+      "reference_images": "需要（角色B定妆参照图）",
+      "structure": "全片提示词（代码块，总时长 10 秒 / 9:16 / 720×1280 / 24fps）",
+      "pairs_with": [],
+      "pairs_note": "整条稿，不拆段拼装",
+      "known_pitfalls": "该人物与卧室躺姿组合生成不了（2026-12-02 实测未能生成），已改走白天沙发版并生成；结尾修复版 Victoria 说先不收、再看看，未记为最终版",
+      "char_count": 1202,
+      "language": "zh-CN"
+    },
+    {
+      "id": "VP013",
+      "title": "编导 · 手法库（运镜/开场/景别/转场等十二类）",
+      "category": "编导手法",
+      "status": "已入库，可直接拼用",
+      "path": "material-library/04_提示词库/编导-手法库.md",
+      "source": "2026-12-03 Victoria 要求全量罗列；与编导 skill 的 references/手法库.md 同源（skill 版只列名称，本版带可拼片段与风险备注）",
+      "date": "2026-12-03",
+      "usage": "手法片段库：从中选段拼进提示词；默认口径 9:16 / 720×1280 / 24fps / 冷白皮 / 明亮曝光",
+      "reference_images": "构图靠首帧定妆图锚定，见拼法",
+      "structure": "十二类（运镜 / 开场 / 景别 / 机位 / 构图 / 转场 / 灯光 / 节奏 / 表演 / 声音 / 结尾 / 生成路线），每条带提示词片段 + 风险备注",
+      "pairs_with": [
+        "VP001",
+        "VP002"
+      ],
+      "pairs_note": "人物锁定段之后拼；一次只选一种运镜 + 一种开场",
+      "known_pitfalls": "不要堆叠多种运镜，生成器一次只吃得下一个主运镜；各条风险备注必看（如全环绕易脸漂）",
+      "char_count": 5709,
+      "language": "zh-CN"
+    }
+  ],
+  "related": [
+    {
+      "title": "抖音重制2-细化拆解与提示词",
+      "path": "material-library/08_文档/抖音重制2-细化拆解与提示词.md",
+      "note": "分段提示词全文，跟拆解文档走，不单列编号"
+    },
+    {
+      "title": "编导手法库（skill 版，只列名称）",
+      "path": "ai-video-director/references/手法库.md",
+      "note": "与 VP013 同源"
+    }
+  ]
+}
