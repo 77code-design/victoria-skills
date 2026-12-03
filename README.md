@@ -1,15 +1,80 @@
-# Victoria's Custom Skills
+# Victoria's Custom Skills & Material Library
 
-为 Victoria 专门建的 2 个 Muse skill，可直接放回 `~/workspace/custom-skills/` 使用。
+Victoria 的个人仓库：存放为她专门建的 Muse skill，以及她的素材库的文字资产（提示词、台账、拆解文档与全量清单）。
 
-## 1. ai-video-director — AI 视频编导
-完整的编导 skill：定调与观众钩子、叙事结构、表演导演、场面调度、节奏剪辑、声音、美术统筹和制片路线；看家强项是场景 / 环境 / 灯光 / 人物 / 镜头四层逐帧拆解。
-- `ai-video-director/SKILL.md`
-- `ai-video-director/skill.yaml`
-- `ai-video-director/references/手法库.md` — 十二类手法，带提示词片段和风险备注
+- 仓库：`77code-design/victoria-skills`（Private）
+- 首次导入：2026-12-03，2 个 skill + README
+- 本次扩充：2026-12-03，README 扩写 + 素材库全部文字文件（29 个）
 
-## 2. material-library-workbench — 素材库工作台
-把散落的图片、视频、提示词和文档整理成可浏览的素材库工作台：先盘点实测规格再建索引，含角色档案、服装、场景、提示词模块、成片台账和页面版。
-- `material-library-workbench/SKILL.md`
-- `material-library-workbench/skill.yaml`
-- `material-library-workbench/scripts/inventory.py`
+---
+
+## 一、为 Victoria 专门建的 Skill（2 个）
+
+### 1. ai-video-director — AI 视频编导
+
+完整的编导 skill，不是单一的拆解/镜头技巧。
+
+- **职责全貌**：定调与观众钩子、叙事结构、表演导演、场面调度、节奏剪辑、声音、美术统筹、制片路线、主动补位
+- **看家强项**：对场景、环境、灯光、人物、镜头的实测级把握
+  - 四层逐帧拆解：场景/环境、灯光、人物、镜头（景别用脸宽占比实测，不靠"近景"猜）
+  - 首帧锚定构图：构图靠首帧定妆图，提示词喊"拉远"基本无效（实测只动约 2 个百分点）
+  - 动态质检：幅度 = 位置 × 速度 × 运动模糊，只验静帧位置算漏检
+  - 卡点图谱先行、原 BGM 保全
+- **开场库**：好莱坞 / 意外 / 倒叙 / 变装 / POV
+- **生成器定式对策**：托腮定式、结尾回落平静、文字标签错位、领口滑一字肩、续生脸漂（双图锁脸）
+- 文件：
+  - `ai-video-director/SKILL.md` — 主文件
+  - `ai-video-director/skill.yaml` — 元信息
+  - `ai-video-director/references/手法库.md` — 十二类手法（运镜/开场/景别/机位等），每条带提示词片段和风险备注
+
+### 2. material-library-workbench — 素材库工作台
+
+把散落的图片、视频、提示词和文档整理成可浏览的素材库工作台。
+
+- **方法**：先盘点实测规格（ffprobe / PIL，跳过隐藏缩略图目录）再建索引，默认只建索引不动原文件
+- **结构**：8 分区分类（按工作类型）、提示词模块库、成片台账（状态 + 底版规则）、可浏览页面
+- 文件：
+  - `material-library-workbench/SKILL.md` — 主文件
+  - `material-library-workbench/skill.yaml` — 元信息
+  - `material-library-workbench/scripts/inventory.py` — 盘点脚本
+
+### 怎么取回使用
+
+把 `ai-video-director/` 和 `material-library-workbench/` 两个文件夹原样放回 `~/workspace/custom-skills/` 下，即可被 Muse 检索和触发。
+
+---
+
+## 二、素材库（文字部分已同步，媒体原件未入仓）
+
+素材库 v4（2026-12-03）：共 90 个媒体文件（视频 62 / 图片 28），07 声音另有 10 条独立音频，04 提示词库现为 13 个模块（含编导手法库）。
+
+`material-library/` 下按原分区同步了全部 29 个文字文件：
+
+| 分区 | 内容 | 文字文件 |
+|---|---|---|
+| 01_角色档案 | 角色 A/B/C 档案说明 | README |
+| 02_服装单品 | 服装单品说明 | README |
+| 03_场景 | 场景说明 | README |
+| 04_提示词库 | 人物锁定、妆容、穿搭、发型、场景、编导手法库等模块 | README + 13 个模块 |
+| 05_参考原片 | 参考原片说明 | README |
+| 06_成片 | 成片台账（状态、底版关系） | README + BRIDGE_PLAN |
+| 07_声音 | 音频与混音说明 | README |
+| 08_文档 | 抖音重制 / 重制2 拆解报告、卡点图谱、细化拆解与提示词 | README + 4 份文档 |
+| 根目录 | 素材库总说明、全量清单、搬移记录 | README + 2 个 CSV |
+
+`material-library/全量清单.csv` 是全部 90 个媒体的实测清单（规格以 ffprobe / 图片实测为准），据此可以定位每一个媒体文件。
+
+### 媒体原件为什么不在这个仓库里
+
+- 媒体共 100 个文件、约 259 MB（视频 62 个约 237 MB、图片 28 个约 15 MB、音频 10 个约 6 MB）
+- Muse 的 GitHub 连接器只能推送 UTF-8 文字文件，二进制会被整批拒绝；素材库浏览页面的单文件导出版约 64 MB，也超过连接器 16 MB 的单次上限和 GitHub 网页上传 25 MB 的单文件上限
+- 所以媒体原件目前仍在 Muse 的素材库文件夹里保管，本仓库先同步文字资产和清单；媒体的入仓方式（网页分批上传原件 / 打包成 Release 附件 / 只存清单）待定后另行执行
+
+---
+
+## 三、同步记录
+
+| 日期 | 内容 | 提交 |
+|---|---|---|
+| 2026-12-03 | 首次导入：2 个 skill（6 个文件）+ README | f9d7616 |
+| 2026-12-03 | README 扩写 + 素材库 29 个文字文件 | 本次提交 |
