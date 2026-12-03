@@ -1,0 +1,5 @@
+name: "ai_video_director"
+title: "AI 视频编导"
+description: "完整的编导 skill：定调与观众钩子、叙事结构、表演导演、场面调度、节奏剪辑、声音、美术统筹和制片路线都在职责内；看家强项是对场景、环境、灯光、人物和镜头的实测级把握（四层逐帧拆解、镜头景别实测、卡点图谱、首帧锚定构图、开场库、生成器定式对策、动态质检）。用户要复刻/重制/新拍人物视频、做编导拆解或报开场类型时使用。"
+category: "Media and creation"
+include_in_prompt: true

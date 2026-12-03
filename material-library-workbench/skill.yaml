@@ -1,0 +1,5 @@
+name: "material_library_workbench"
+title: "素材库工作台"
+description: "把散落的图片、视频、提示词和文档整理成可浏览的素材库工作台，先盘点实测规格再建索引，含角色档案、服装、场景、提示词模块、成片台账和页面版。用户要整理素材库、建工作台、给素材建索引或更新素材库页面时使用。"
+category: "Work and knowledge"
+include_in_prompt: true
